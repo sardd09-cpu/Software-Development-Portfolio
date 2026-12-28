@@ -1,57 +1,82 @@
-# Software Development Portfolio
+# Saeed Al Waala | IT Support & Software Development Portfolio
 
-**Developer:** Saeed Al Waala  
-**Focus:** Software development, workflow automation, and practical IT systems.
+**Professional focus:** IT Support, ICT Operations, and practical software tools  
+**Location:** Saudi Arabia  
+**Portfolio:** [GitHub profile](https://github.com/sardd09-cpu)
 
-This portfolio presents two selected software projects. The original project repositories remain private; this repository contains public-facing case studies only.
+## About
 
-## Featured projects
+I work in IT support and develop practical software prototypes that improve the way technical services and equipment are organized. My work focuses on supporting end users, troubleshooting Windows workstations, assisting with user-account and access administration, documenting technical work, and building lightweight tools for IT operations.
 
-### 1. IT Self-Service Kiosk
-**Status:** In development — interactive prototype.
+This repository is the public professional profile and evidence index for selected work. It is intended to help organize accurate information for a CV, professional summary, job-responsibility profile, skills matrix, and project portfolio.
 
-An Arabic-first self-service kiosk concept designed to help employees discover IT services, submit requests, and follow request progress through a tablet-friendly interface.
+## Areas of practical focus
 
-**Demonstrated capabilities**
-- Arabic right-to-left interface and responsive layouts.
-- Guided service categories and request journeys.
-- Employee-facing kiosk flow and IT support review interface.
-- Request status tracking and activity history.
-- Simulated approval stages for demonstration.
+- **IT support operations:** End-user support, workstation troubleshooting, incident documentation, and practical service workflows.
+- **User and access administration:** User lifecycle and access-management concepts involving Active Directory and Microsoft Entra ID.
+- **IT asset operations:** Asset registration, identification, custody, assignment, return, condition tracking, maintenance history, and reporting.
+- **Software development:** C#, .NET, ASP.NET Core, HTML, CSS, and JavaScript.
+- **Automation and documentation:** Excel-based reporting, QR-based lookup, workflow design, testing, debugging, and technical documentation.
+- **User interfaces:** Arabic right-to-left and English left-to-right interface design.
 
-**Technology:** HTML5, CSS3, Vanilla JavaScript, and browser Local Storage.
+These are areas of work and development, not a claim that every item is backed by a formal certification. Certifications, employment dates, and official responsibilities will only be listed when supporting documents are available.
 
-**Scope and limitations:** This is a prototype using synthetic demonstration data. It is not connected to real HR, identity, email, access-control, or production systems. Approval and execution flows are simulated.
+## Selected projects
 
-[Read the kiosk case study](projects/it-self-service-kiosk.md)
+### 1. IT Asset Hub
+A local development prototype for tracking IT equipment through its lifecycle: registration, identification, custody, storage, assignment, return, maintenance, and movement history.
 
-### 2. IT Asset Hub
-**Status:** Local development prototype.
+- QR-based asset lookup and manual search.
+- Custody and employee-assignment workflows.
+- Condition, maintenance, and movement records.
+- Excel export and bilingual interface.
 
-A bilingual asset-management application concept for tracking IT equipment and its operational lifecycle.
+[Read the project case study](projects/it-asset-hub.md)
 
-**Demonstrated capabilities**
-- Asset registration and identification.
-- QR-based lookup and manual search.
-- Employee custody, assignment, and return workflows.
-- Condition tracking, maintenance, and movement history.
-- Excel workbook export.
-- Arabic/English user interface and responsive design.
+**Status and limitations:** Local prototype only. It is not approved for production or company-network deployment. Its current limitations are documented in the case study.
 
-**Technology:** C#, .NET 10, ASP.NET Core, and JavaScript.
+### 2. IT Self-Service Kiosk
+An interactive tablet-oriented prototype for browsing IT services, following guided request journeys, and reviewing request status.
 
-**Scope and limitations:** This is a local development prototype, not an approved production system. It has no centralized database, enterprise identity integration, or production role-based authentication. It must not be exposed to a company network or the public internet.
+- Arabic-first, responsive right-to-left interface.
+- Employee-facing kiosk and IT support review views.
+- Demonstration request history and simulated approval stages.
 
-[Read the IT Asset Hub case study](projects/it-asset-hub.md)
+[Read the project case study](projects/it-self-service-kiosk.md)
 
-## Development approach
+**Status and limitations:** Prototype only. Authentication, notifications, approvals, and integrations are simulated.
 
-The development workflow includes requirements analysis, feature planning, interface design, implementation, debugging, refactoring, and testing. AI tools may assist with analysis and implementation tasks; the developer remains responsible for technical decisions, code review, integration, testing, and validating the delivered behavior.
+## Professional evidence and documents
 
-## Privacy and ownership
+Use the following files as the structured source for preparing professional documents:
 
-This repository intentionally excludes original source code, internal company documents, real operational records, credentials, employee data, server paths, and private deployment details. Project descriptions are high-level case studies prepared for portfolio presentation. All internal and original repositories remain private.
+- [Professional profile](PROFILE.md) — approved profile wording in Arabic and English.
+- [Skills and evidence matrix](SKILLS-EVIDENCE-MATRIX.md) — each skill area, the available evidence, and what is still needed.
+- [Evidence register template](EVIDENCE-REGISTER-TEMPLATE.md) — a consistent format for recording screenshots, test results, project artifacts, and work samples.
+- [Professional documents guide](PROFESSIONAL-DOCUMENTS-GUIDE.md) — how to prepare a CV, professional summary, responsibilities, project reports, and supporting evidence.
 
-## Contact and source access
+Evidence should be traceable to a real artifact, such as a sanitized screenshot, source-control commit, test report, project document, training record, or authorized employment document. A project description alone does not prove employment, a qualification, or a certification.
 
-Selected project source repositories are private and are not linked for public cloning. This portfolio is intended to provide a concise overview of the developer's work and demonstrated skills.
+## Development and validation approach
+
+Projects are documented with their purpose, demonstrated features, technology, current status, limitations, and privacy boundaries. Where available, implementation evidence should be supplemented with test results, version history, and sanitized demonstrations. Unverified features must not be described as completed or production-ready.
+
+## Privacy and responsible publication
+
+This public repository intentionally contains portfolio information and sanitized case studies only. It must not contain:
+
+- Company-confidential files, internal forms, or non-public procedures.
+- Employee names, identifiers, contact details, or real asset records.
+- Passwords, tokens, API keys, private certificates, or connection strings.
+- Internal IP addresses, server paths, security settings, or deployment secrets.
+- Private source code unless it has been reviewed and explicitly approved for publication.
+
+Original project repositories remain private. Do not change their visibility merely to make this portfolio look more complete.
+
+## Important distinction
+
+This portfolio is a record of selected work and learning. It is not an employment certificate, government credential, professional license, or vendor certification. Official employment and training claims must be supported by the organization or training provider that issued them.
+
+---
+
+*Maintained as a factual, evidence-based professional portfolio. Project status and evidence should be updated whenever new work is completed and verified.*
